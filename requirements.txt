@@ -1,0 +1,21 @@
+# ML Framework
+scikit-learn==1.3.2
+pandas==2.1.3
+numpy==1.24.3
+
+# MLflow (latest version with aliases support)
+mlflow==2.10.0
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Web app
+streamlit==1.29.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Utilities
+python-dotenv==1.0.0
